@@ -1,38 +1,41 @@
-# Tiny Tapeout project information (Wokwi project)
+# Tiny Tapeout project information (Verilog RTL project)
 project:
-  wokwi_id: "482003902691552257" # Set this to the ID of your Wokwi project (the number from the project's URL)
   title: "Puttyngoo's Proj" # Project title
   author: "Puttyngoo" # Your name
   discord: "Puttyngoo" # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description: "Temporary Project" # One line description of what your project does
-  language: "Wokwi" # other examples include SystemVerilog, Amaranth, VHDL, etc
+  description: "Unsigned 4x4 Dadda tree multiplier"
+  language: "Verilog"
   clock_hz: 0 # Clock frequency in Hz (or 0 if not applicable)
 
   # How many tiles your design occupies? A single tile is about 340x160 uM.
   tiles: "1x1" # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 3x4 or 4x4
 
+  top_module: "tt_um_puttyngoo_dadda4x4"
+  source_files:
+    - "project.v"
+
 # The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
 pinout:
   # Inputs
-  ui[0]: ""
-  ui[1]: ""
-  ui[2]: ""
-  ui[3]: ""
-  ui[4]: ""
-  ui[5]: ""
-  ui[6]: ""
-  ui[7]: ""
+  ui[0]: "A[0]"
+  ui[1]: "A[1]"
+  ui[2]: "A[2]"
+  ui[3]: "A[3]"
+  ui[4]: "B[0]"
+  ui[5]: "B[1]"
+  ui[6]: "B[2]"
+  ui[7]: "B[3]"
 
   # Outputs
-  uo[0]: ""
-  uo[1]: ""
-  uo[2]: ""
-  uo[3]: ""
-  uo[4]: ""
-  uo[5]: ""
-  uo[6]: ""
-  uo[7]: ""
+  uo[0]: "Product[0]"
+  uo[1]: "Product[1]"
+  uo[2]: "Product[2]"
+  uo[3]: "Product[3]"
+  uo[4]: "Product[4]"
+  uo[5]: "Product[5]"
+  uo[6]: "Product[6]"
+  uo[7]: "Product[7]"
 
   # Bidirectional pins
   uio[0]: ""
