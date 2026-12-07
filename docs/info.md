@@ -11,3 +11,10 @@ You can also include images in this folder and reference them in the markdown. E
 
 This project is a combinational unsigned 4×4 Dadda-tree multiplier. Drive operand A on `ui_in[3:0]` and operand B on `ui_in[7:4]`; the 8-bit product appears on `uo_out[7:0]`. No clock is required.
 
+## How to test
+
+Explain how to use your project
+
+## External hardware
+
+None
